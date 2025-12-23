@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Ranita 🐸</title>
+  <style>
+    /* ===== Estilos generales ===== */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #f3f8f3; color: #333; line-height: 1.6; }
+    header { background-color: #1d5e1a; color: white; padding: 15px 0; text-align: center; }
+    header h1 { font-size: 2rem; margin-bottom: 5px; }
+    nav a { color: white; text-decoration: none; margin: 0 10px; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    /* ===== Hero (imagen principal) ===== */
+    .hero {
+      position: relative;
+      background: url('https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+      color: white; text-align: center; padding: 100px 20px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4); /* capa para que se lea bien el texto */
+    }
+    .hero h2, .hero p {
+      position: relative;
+      z-index: 2;
+    }
+    .hero h2 { font-size: 2.8rem; margin-bottom: 15px; text-shadow: 2px 2px 5px rgba(0,0,0,0.4); }
+    .hero p { font-size: 1.2rem; background: rgba(0,0,0,0.4); display:inline-block; padding:10px 20px; border-radius:8px; }
+
+    /* ===== Menú ===== */
+    .menu { padding: 40px 20px; background: white; text-align: center; }
+    .menu h2 { color: #1d5e1a; margin-bottom: 20px; font-size: 2rem; }
+    .menu-category { margin: 20px auto; max-width: 600px; text-align: left; }
+    .menu-category h3 { border-bottom: 3px solid #c0392b; margin-bottom: 10px; padding-bottom: 5px; color:#1d5e1a; }
+    .menu-item { display:flex; justify-content:space-between; margin-bottom:8px; }
+
+    /* ===== Contacto ===== */
+    .contacto { background:#e8f5e9; padding: 40px 20px; text-align:center; border-top:3px solid #1d5e1a; }
+    .contacto h2 { color:#1d5e1a; margin-bottom:15px; font-size: 2rem; }
+    .contacto p { margin-bottom:12px; font-size: 1.1rem; }
+    .contacto a.btn {
+      display:inline-block; margin:6px 8px; padding:10px 15px;
+      color:white; background:#1d5e1a; border-radius:5px; text-decoration:none;
+      transition:background .25s; font-weight:bold;
+    }
+    .contacto a.btn:hover { background:#c0392b; }
+
+    /* ===== Mapa ===== */
+    .mapa { margin-top:25px; display:flex; flex-direction:column; align-items:center; gap:10px; }
+    .mapa iframe { border:0; width:90%; max-width:700px; height:350px; border-radius:10px; box-shadow:0 0 10px rgba(0,0,0,0.2); }
+
+    /* ===== Footer ===== */
+    footer { background:#1d5e1a; color:white; text-align:center; padding:15px 0; font-size:0.9rem; }
+
+    @media (max-width:600px) {
+      .menu-item { flex-direction:column; align-items:flex-start; }
+      .hero h2 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>La Ranita 🐸</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h2>Bienvenidos a La Ranita</h2>
+    <p>Tradicion Y Sabor Desde 2014</p>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>🍽️ Nuestro Menú</h2>
+
+    <div class="menu-category">
+      <h3>Platos principales</h3>
+      <div class="menu-item"><span>Tacos dorados de pollo</span><span>$85</span></div>
+      <div class="menu-item"><span>Enchiladas verdes</span><span>$90</span></div>
+      <div class="menu-item"><span>Pozole rojo</span><span>$110</span></div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Bebidas</h3>
+      <div class="menu-item"><span>Agua de horchata</span><span>$25</span></div>
+      <div class="menu-item"><span>Agua de jamaica</span><span>$25</span></div>
+      <div class="menu-item"><span>Refrescos</span><span>$30</span></div>
+    </div>
+
+    <div class="menu-category">
+      <h3>Postres</h3>
+      <div class="menu-item"><span>Flan napolitano</span><span>$45</span></div>
+      <div class="menu-item"><span>Pastel de tres leches</span><span>$50</span></div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>📞 Contáctanos</h2>
+    <p>Llámanos al <strong>+52 625 154 2493</strong></p>
+    <p>📍 Direccion: 20 de Noviembre, Downtown, Juárez, 23469 Cabo San Lucas, B.C.S.</p>
+
+    <a class="btn" href="tel:+526251542493">📲 Llamar ahora</a>
+    <a class="btn" href="https://wa.me/526251542493" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="btn" href="https://www.facebook.com/profile.php?id=100063547904713" target="_blank" rel="noopener">📘 Facebook</a>
+
+    <div class="mapa">
+      <!-- Tu mapa exacto -->
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.6561743127095!2d-109.91230259999999!3d22.8891562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86af4afaf28902c5%3A0x3509db5f7ab5ab0e!2sLa%20Ranita!5e0!3m2!1ses-419!2smx!4v1760858362066!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 La Ranita. Tradición de sabor desde 2014.</p>
+  </footer>
+
+</body>
+</html>
